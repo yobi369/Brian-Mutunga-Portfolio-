@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f2f0e9">
+<meta name="description" content="A first-person engineering case study on the goals, design approach and responsible limitations of PacketWhisperer-AI, an independently developed network traffic analysis project.">
+<link rel="canonical" href="https://brianmutunga.vercel.app/journal/packetwhisperer-ai.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Inside PacketWhisperer-AI — BM Tech Engineering Journal">
+<meta property="og:description" content="The engineering thinking behind an AI-assisted network traffic analysis project.">
+<meta property="og:url" content="https://brianmutunga.vercel.app/journal/packetwhisperer-ai.html">
+<title>Inside PacketWhisperer-AI — BM Tech Engineering Journal</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/journal/styles.css">
+<link rel="stylesheet" href="/journal/article.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"TechArticle","headline":"Inside PacketWhisperer-AI: building a clearer view of network signals","description":"A first-person engineering case study on an independently developed network traffic analysis project.","author":{"@type":"Person","name":"Brian Mutunga","url":"https://brianmutunga.vercel.app/"},"publisher":{"@type":"Organization","name":"BM Tech"},"mainEntityOfPage":"https://brianmutunga.vercel.app/journal/packetwhisperer-ai.html","datePublished":"2026-12-08","dateModified":"2026-12-08"}
+</script>
+</head>
+<body>
+<a class="skip" href="#article">Skip to article</a>
+<header class="masthead"><a class="brand" href="/" aria-label="BM Tech home"><span class="mark">BM<span>↗</span></span><span>BM TECH<small>ENGINEERING · RESEARCH · INNOVATION</small></span></a><nav aria-label="Main navigation"><a href="/journal/">Journal</a><a href="/">Portfolio</a><a class="contact" href="/#contact">Contact ↗</a></nav></header>
+<main id="article">
+<header class="article-head">
+<a class="back" href="/journal/">← BACK TO THE JOURNAL</a>
+<p class="category">ENGINEERING CASE STUDY / NETWORK SECURITY</p>
+<h1>Inside PacketWhisperer-AI: building a clearer view of network signals</h1>
+<p class="article-deck">A project-led look at the motivation, design considerations and responsible boundaries behind an AI-assisted network traffic analysis tool.</p>
+<div class="byline"><span>BY BRIAN MUTUNGA</span><span>8 DECEMBER 2026</span><span>ENGINEERING NOTES / 01</span></div>
+</header>
+<div class="article-visual" role="img" aria-label="Abstract network of connected nodes representing traffic analysis"><div class="visual-grid"></div><div class="visual-ring ring-one"></div><div class="visual-ring ring-two"></div><div class="visual-core">PW<small>ANALYSIS</small></div><span class="visual-node vn1"></span><span class="visual-node vn2"></span><span class="visual-node vn3"></span><span class="visual-node vn4"></span><p>NETWORK OBSERVATION / STRUCTURED SIGNALS / HUMAN REVIEW</p></div>
+<div class="article-layout">
+<aside class="article-aside"><span>IN THIS ARTICLE</span><a href="#problem">The problem space</a><a href="#approach">Design approach</a><a href="#workflow">Analysis workflow</a><a href="#boundaries">Responsible boundaries</a><a href="#lessons">Engineering lessons</a><a href="#next">What comes next</a></aside>
+<article class="prose">
+<p class="opening">Network traffic contains useful signals, but interpreting those signals can be difficult when observations are fragmented across protocols, flows and event records. PacketWhisperer-AI is my attempt to explore how a focused software tool can make network-traffic analysis more approachable without pretending that automation replaces an analyst.</p>
+<h2 id="problem">The problem space</h2>
+<p>When I started exploring this project, the central question was not simply how to display packets. It was how to help a user move from raw or structured network observations toward a more understandable picture of what may deserve attention.</p>
+<p>That distinction matters. A dashboard can make data visible, but visibility alone does not guarantee understanding. Useful analysis needs context: what was observed, how it was grouped, why an item was highlighted and what evidence supports the interpretation.</p>
+<h2 id="approach">Designing the approach</h2>
+<p>I approached PacketWhisperer-AI as an engineering project at the intersection of network analysis, security workflows and AI-assisted interpretation. The aim is to organise network observations and make selected findings easier to inspect.</p>
+<p>The project is represented in my portfolio as an AI-assisted network-traffic analysis tool. Its implementation and capabilities should be assessed against the repository and available demonstration, rather than inferred from the name or interface alone.</p>
+<div class="callout"><span>DESIGN PRINCIPLE</span><p>Automation should help organise and explain evidence. It should not silently turn an uncertain signal into a confirmed security incident.</p></div>
+<h2 id="workflow">A useful analysis workflow</h2>
+<p>A responsible workflow for this class of tool can be understood as a sequence:</p>
+<ol><li><strong>Observe:</strong> collect or load network information from an authorised source.</li><li><strong>Structure:</strong> organise observations into useful records, flows or protocol-level views.</li><li><strong>Highlight:</strong> surface patterns or findings that may warrant attention.</li><li><strong>Explain:</strong> provide enough context for a person to understand why an item was highlighted.</li><li><strong>Review:</strong> let an analyst validate the evidence before taking action.</li></ol>
+<p>This sequence is a design lens for evaluating the project, not a claim that every stage is fully automated or production-ready in every deployment.</p>
+<h2 id="boundaries">Responsible boundaries</h2>
+<p>Network analysis tools must be used only on systems and traffic the operator is authorised to inspect. Test data and demonstrations should be clearly distinguished from live environments. Findings need to retain their evidence and uncertainty, and an AI-generated explanation should never be treated as proof by itself.</p>
+<p>For that reason, this case study does not claim that PacketWhisperer-AI independently detects every threat, replaces a security operations team or has been validated across production networks. Those would require defined evaluation datasets, repeatable benchmarks, documented false-positive and false-negative analysis, and operational testing.</p>
+<h2 id="lessons">Engineering lessons</h2>
+<p>The broader lesson is that security software is not just about producing alerts. It is about preserving context and making the path from observation to interpretation inspectable. A useful interface should help someone ask better questions, not hide the assumptions behind a score or label.</p>
+<p>It is also important to write honestly about project maturity. A working prototype, a controlled demonstration and a production deployment are different things. Good engineering communication makes those distinctions visible.</p>
+<h2 id="next">What comes next</h2>
+<p>The next useful step for a project like this is disciplined evaluation: document the supported input formats, define representative test cases, measure how consistently findings can be reproduced, and make the evidence behind each result easy to inspect. Any future capability claims should follow that evidence.</p>
+<div class="project-panel"><span>EXPLORE THE ORIGINAL PROJECT</span><h3>PacketWhisperer-AI</h3><p>Visit the repository for source, implementation details and current project status. A demonstration is also available from the portfolio.</p><div><a href="https://github.com/yobi369/PacketWhisperer-AI" target="_blank" rel="noopener noreferrer">GITHUB REPOSITORY ↗</a><a href="https://packetwhisper.vercel.app" target="_blank" rel="noopener noreferrer">PROJECT DEMO ↗</a></div></div>
+<p class="disclosure">Editorial note: This article describes the project at a high level. It intentionally avoids unverified performance figures and does not imply independent security validation. Project capabilities may change as development continues.</p>
+<a class="back bottom-back" href="/journal/">← MORE FROM THE ENGINEERING JOURNAL</a>
+</article>
+</div>
+</main>
+<footer><a class="brand" href="/"><span class="mark">BM<span>↗</span></span><span>BM TECH<small>ENGINEERING · RESEARCH · INNOVATION</small></span></a><span>© <span id="year">2026</span> BM TECH</span><a href="/#contact">GET IN TOUCH ↗</a></footer>
+<script src="/journal/journal.js" defer></script>
+</body></html>
