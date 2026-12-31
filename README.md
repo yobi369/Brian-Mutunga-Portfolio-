@@ -1,6 +1,6 @@
 # BM Tech — Software Products & Technology Services
 
-BM Tech is an independent technology business founded by Brian Mutunga, based in Kenya and serving customers in Kenya and internationally.
+BM Tech is an emerging technology business co-founded by Brian Mutunga and Ivy Wahu, based in Kenya and developing software products and practical technology services for organisations in Kenya and internationally.
 
 The business combines two complementary areas:
 
@@ -15,7 +15,7 @@ Before a product is offered to customers, its scope, licensing, security posture
 
 ## Business website
 
-- Website: https://brianmutunga.vercel.app/
+- Website: https://brianmutunga.vercel.app/\n- Company overview: https://brianmutunga.vercel.app/company.html
 - GitHub: https://github.com/yobi369
 - Location: Kenya
 - Market: Kenya and international
