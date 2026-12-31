@@ -15,7 +15,8 @@ Before a product is offered to customers, its scope, licensing, security posture
 
 ## Business website
 
-- Website: https://brianmutunga.vercel.app/\n- Company overview: https://brianmutunga.vercel.app/company.html
+- Website: https://brianmutunga.vercel.app/
+- Company overview: https://brianmutunga.vercel.app/company.html
 - GitHub: https://github.com/yobi369
 - Location: Kenya
 - Market: Kenya and international
